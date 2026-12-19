@@ -1,7 +1,7 @@
 LYRICS MOTION — cara pakai
 
 PASANG
-1. Backup, lalu timpa plugins/downloader/lyricsmotion.js dengan file ini.
+1. Simpan code ke dalam plugin botmu
 2. Di folder bot: npm install axios @napi-rs/canvas
 3. Pastikan ffmpeg terpasang (cek: ffmpeg -version)
 4. Restart bot.
