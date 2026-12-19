@@ -1,5 +1,10 @@
 LYRICS MOTION
 
+HOW TO USE 
+. LYRICSMOTION (SONG)
+. LYRICSMOTION SONG | (CUSTOM TIME)
+ EXAMPLE . LYRICSMOTION ABOUT YOU 0:01-0:47
+ 
 A standalone bot plugin that creates a code-inspired animated lyrics video from a selected song segment.
 
 Features:
